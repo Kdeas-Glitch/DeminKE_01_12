@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeminKE_01_12", "DeminKE_01_12\DeminKE_01_12.csproj", "{D0EB2852-A6D6-44E2-9CDF-A107C955DD61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test_DeminKE_01_12", "Test_DeminKE_01_12\Test_DeminKE_01_12.csproj", "{E8121979-71B4-47A9-AF60-A28D863E2893}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0EB2852-A6D6-44E2-9CDF-A107C955DD61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0EB2852-A6D6-44E2-9CDF-A107C955DD61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0EB2852-A6D6-44E2-9CDF-A107C955DD61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0EB2852-A6D6-44E2-9CDF-A107C955DD61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8121979-71B4-47A9-AF60-A28D863E2893}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8121979-71B4-47A9-AF60-A28D863E2893}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8121979-71B4-47A9-AF60-A28D863E2893}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8121979-71B4-47A9-AF60-A28D863E2893}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {62AEAEEA-AF49-457F-B9E9-CFAE8AF025E9}
+	EndGlobalSection
+EndGlobal

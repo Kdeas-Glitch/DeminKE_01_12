@@ -1,0 +1,15 @@
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.AssemblyInfoInputs.cache
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.AssemblyInfo.cs
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.csproj.CoreCompileInputs.cache
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.sourcelink.json
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\bin\Debug\net8.0\DeminKE_01_12.exe
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\bin\Debug\net8.0\DeminKE_01_12.deps.json
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\bin\Debug\net8.0\DeminKE_01_12.runtimeconfig.json
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\bin\Debug\net8.0\DeminKE_01_12.dll
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\bin\Debug\net8.0\DeminKE_01_12.pdb
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.dll
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\refint\DeminKE_01_12.dll
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.pdb
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\DeminKE_01_12.genruntimeconfig.cache
+C:\Users\st310-04\Desktop\DeminKE_03_03\DeminKE_01_12\DeminKE_01_12\obj\Debug\net8.0\ref\DeminKE_01_12.dll
